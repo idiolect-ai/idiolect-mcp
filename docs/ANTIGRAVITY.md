@@ -1,7 +1,7 @@
 # Idiolect AI for Antigravity
 
 Idiolect AI uses your portable Writing Profile to write and refine prose in your voice.
-The publisher is Moshpit Labs; the plugin identifier is `idiolect-ai` and MCP server is `idiolect`.
+The publisher is Idiolect AI; the plugin identifier is `idiolect-ai` and MCP server is `idiolect`.
 
 ## Install locally
 
