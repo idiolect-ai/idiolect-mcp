@@ -36,8 +36,9 @@ Do not use Idiolect AI for:
 4. **Show the result as Idiolect AI returned it.** Do not change the wording. If you must change
    it, tell the user what you changed.
 5. **Record what happened.** When the user sends, publishes or uses the text, call
-   `refine_writing` with `outcome`. If the user changed the text first, also send the final text
-   as `finalText`, with `editAuthor`.
+   `record_writing_feedback` with `outcome` `kept`, or `edited` with the final text as
+   `finalText` and `editAuthor`. If the user says what they think of the text, send their words
+   as `comment`. Record nothing for a draft that the user has not used yet.
 
 ## Rules
 
@@ -47,3 +48,10 @@ Do not use Idiolect AI for:
 - Read the current profile with `view_writing_profile`. Do not keep a copy of the profile in
   memory, notes or files. The profile changes as the user writes, and a copy becomes old.
 - If a result says that the user has no words left, call `view_account` and tell the user.
+- If the user has more than one Writing Profile, `view_writing_profile` lists them. To write
+  with another one, pass its name as `profile`, or call `manage_profile` with
+  `set_current_profile` when the user wants to switch for good.
+- If the user has no Writing Profile and does not want to make one now, the first result offers
+  a ready-made style: plainspoken, conversational or analytical. Send the user's choice back.
+- If the user asks for their Writing Profile as a file, call `view_writing_profile` with
+  `format` `voice_md`. It returns VOICE.md, an open format that other AI tools can read.

@@ -26,7 +26,8 @@ piece of writing sound more like the user.
      approved pieces as `evidence`.
    - If the user has a Writing Profile, call `manage_profile` with `add_samples`.
 6. **Answer the questions.** Idiolect AI can ask questions about how the user writes. Ask the user
-   these questions, and send the answers with `answer_question`.
+   these questions. Send each answer with `manage_profile`, action `answer_question`, the
+   `questionId` that came with the question, and `answeredBy` `user`.
 7. **Show the result.** Call `view_writing_profile` and tell the user, in a few lines, what Idiolect
    AI learned. If the user says that a habit is correct, call `confirm_habit`. If the user says
    that a habit is wrong, ask how they really write and call `add_rule` with `correctsHabitId`.

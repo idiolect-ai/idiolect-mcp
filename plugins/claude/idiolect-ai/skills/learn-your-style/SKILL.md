@@ -15,9 +15,9 @@ coding task or a research task.
 | What you see | What to do |
 | :- | :- |
 | The user states a lasting writing preference, for example "I never use em dashes" or "Sign my work emails as M". | Call `manage_profile` with `add_rule`. Keep the user's words and the scope that they gave. |
-| The user corrects the style of text from Idiolect AI. | Call `refine_writing` with the change in the user's words. If the correction can apply to later writing, ask if the user wants to keep it. If yes, call `add_rule`. |
+| The user corrects the style of text from Idiolect AI. | Call `refine_writing` with the change in the user's words. If the user only reacts and asks for no change, call `record_writing_feedback` with their words as `comment`. If the correction can apply to later writing, ask if the user wants to keep it. If yes, call `add_rule`. |
 | The user corrects the style of text that you wrote without Idiolect AI. | Ask if the user wants to keep the correction for later writing. If yes, call `add_rule`. |
-| The user changes text from Idiolect AI and then uses it. | Call `refine_writing` with `outcome` `edited`, the final text as `finalText` and `editAuthor` `user`. |
+| The user changes text from Idiolect AI and then uses it. | Call `record_writing_feedback` with `outcome` `edited`, the final text as `finalText` and `editAuthor` `user`. |
 | The user shares text that they wrote themselves, for example a pasted essay, an old post or their own draft. | Ask one time in the conversation: "Can I add your writing to your Writing Profile?" If yes, call `manage_profile` with `add_samples`. Use the same permission for the rest of the conversation. |
 | The user agrees with a habit that `view_writing_profile` shows. | Call `manage_profile` with `confirm_habit`. |
 | The user says that a habit in their Writing Profile is wrong. | Ask how they really write. Call `add_rule` with `correctsHabitId` and the user's words. |
