@@ -23,7 +23,7 @@ Use `grok mcp doctor idiolect` for connection diagnostics.
 A visible catalog alone does not prove that protected writing works.
 
 A future marketplace entry must reference the official
-`https://github.com/moshpit-labs/idiolect-mcp.git` repository and pin a full 40-character commit SHA.
+`https://github.com/idiolect-ai/idiolect-mcp.git` repository and pin a full 40-character commit SHA.
 That public commit must contain this packaging. No release SHA is selected yet.
 Installing the candidate does not publish or submit it to the marketplace.
 

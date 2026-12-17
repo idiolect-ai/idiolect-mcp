@@ -8,8 +8,8 @@
     "url": "https://idiolect.app"
   },
   "homepage": "https://idiolect.app",
-  "repository": "https://github.com/moshpit-labs/idiolect-mcp",
-  "documentationUrl": "https://github.com/moshpit-labs/idiolect-mcp/tree/main/plugins/claude/idiolect-ai",
+  "repository": "https://github.com/idiolect-ai/idiolect-mcp",
+  "documentationUrl": "https://github.com/idiolect-ai/idiolect-mcp/tree/main/plugins/claude/idiolect-ai",
   "supportUrl": "https://idiolect.app/support",
   "privacyPolicyUrl": "https://idiolect.app/privacy",
   "termsOfServiceUrl": "https://idiolect.app/terms",
