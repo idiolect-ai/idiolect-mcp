@@ -27,12 +27,17 @@ piece of writing sound more like the user.
    - If the user has a Writing Profile, call `manage_profile` with `add_samples`.
 6. **Answer the questions.** Idiolect AI can ask questions about how the user writes. Ask the user
    these questions. Send each answer with `manage_profile`, action `answer_question`, the
-   `questionId` that came with the question, and `answeredBy` `user`.
+   `questionId` that came with the question, `answeredBy` `user`, and the `option` id that the
+   user chose. Put anything else the user said in `text`. If the user skips a question, send
+   `option` `decline`.
 7. **Show the result.** Call `view_writing_profile` and tell the user, in a few lines, what Idiolect
    AI learned. If the user says that a habit is correct, call `confirm_habit`. If the user says
    that a habit is wrong, ask how they really write and call `add_rule` with `correctsHabitId`.
 
 If the user has no writing to share, call `write` for the first piece that they need. Its first
-result can ask questions about how the user writes instead.
+result can ask questions about how the user writes instead. Answer those through `write`, not
+`answer_question`: call `write` again with `setup`, using the same `writingJobVersionId`,
+`choice` `profile`, the returned `round`, and each question with its answer in `firstRun`. Then
+Idiolect AI finishes the piece.
 
 $ARGUMENTS
