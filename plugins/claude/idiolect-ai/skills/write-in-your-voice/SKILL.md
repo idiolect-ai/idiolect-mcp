@@ -35,16 +35,20 @@ Do not use Idiolect AI for:
    `writingJobVersionId` and the change in the user's words.
 4. **Show the result as Idiolect AI returned it.** Do not change the wording. If you must change
    it, tell the user what you changed.
-5. **Record what happened.** When the user sends, publishes or uses the text, call
-   `record_writing_feedback` with `outcome` `kept`, or `edited` with the final text as
-   `finalText` and `editAuthor`. If the user says what they think of the text, send their words
-   as `comment`. Record nothing for a draft that the user has not used yet.
+5. **Record what happened.** Call `record_writing_feedback` with the latest
+   `writingJobVersionId` of the text, or its `outputReference` when no version id came back.
+   - When the user sends, publishes or uses the text, send `outcome` `kept`, or `edited` with
+     the final text as `finalText` and `editAuthor`. Do not send an outcome for a draft that the
+     user has not used yet.
+   - When the user says what they think of the text, send their words as `comment`, also for a
+     draft that they have not used yet.
 
 ## Rules
 
 - Do not invent facts, experiences, opinions or promises. If a fact is missing, ask the user.
 - If the user has no Writing Profile, the first result can ask questions about how the user
-  writes. Ask the user these questions and send back the answers.
+  writes. Ask the user these questions, then send the answers back to the same tool with `setup`,
+  as the result says.
 - Read the current profile with `view_writing_profile`. Do not keep a copy of the profile in
   memory, notes or files. The profile changes as the user writes, and a copy becomes old.
 - If a result says that the user has no words left, call `view_account` and tell the user.
