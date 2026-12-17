@@ -18,8 +18,9 @@ cover letters and bios, speeches, scripts and stories.
    make one.
 2. Ask Claude to write something as usual. You do not have to name Idiolect AI. Claude uses it
    when the text is yours to send, publish or submit.
-3. Tell Claude how you like to write, correct a draft, or share something you wrote. Claude
-   sends what it learns to your Writing Profile, so later writing sounds more like you.
+3. Tell Claude how you like to write, correct a draft from Idiolect AI, or share something you
+   wrote. Claude saves it to your Writing Profile when you ask or say yes, so later writing
+   sounds more like you. The plugin does nothing in tasks that do not use Idiolect AI.
 
 4. To build or improve your Writing Profile, run `/idiolect-ai:setup` in Cowork or Claude Code,
    or ask Claude in chat to set up your Writing Profile.

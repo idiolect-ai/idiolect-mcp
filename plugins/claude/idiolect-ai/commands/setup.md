@@ -15,9 +15,9 @@ piece of writing sound more like the user.
 3. **Collect writing that the user wrote themselves.** Ask for a few pieces of different kinds
    and lengths. The user can:
    - paste text or attach files;
-   - ask you to get pieces from a connected app or folder, such as their sent email, chat
-     messages, documents, notes or blog. Get only what the user asks for. Show the user what you
-     found, and use only the pieces that the user approves.
+   - name a connected app or folder for you to look in, such as their sent email, documents or
+     blog. Look only there and only for what the user asked for. Show the user what you found,
+     and use only the pieces that the user approves.
 4. **Check each piece.** Use only text that the user wrote. Do not use text that AI wrote, text
    that other people wrote, quoted replies, signatures or templates. Remove these parts from a
    piece before you send it.

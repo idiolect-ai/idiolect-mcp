@@ -46,16 +46,18 @@ Do not use Idiolect AI for:
 ## Rules
 
 - Do not invent facts, experiences, opinions or promises. If a fact is missing, ask the user.
-- If the user has no Writing Profile, the first result can ask questions about how the user
-  writes. Ask the user these questions, then send the answers back to the same tool with `setup`,
-  as the result says.
+- If the user has no Writing Profile, `write` or `rewrite` can return questions about how the
+  user writes instead of text. Ask the user these questions. Then call the same tool again with
+  `setup`: the same `writingJobVersionId`, `choice` `profile`, the returned `round`, and each
+  question with the user's answer in `firstRun`.
 - Read the current profile with `view_writing_profile`. Do not keep a copy of the profile in
   memory, notes or files. The profile changes as the user writes, and a copy becomes old.
 - If a result says that the user has no words left, call `view_account` and tell the user.
 - If the user has more than one Writing Profile, `view_writing_profile` lists them. To write
   with another one, pass its name as `profile`, or call `manage_profile` with
   `set_current_profile` when the user wants to switch for good.
-- If the user has no Writing Profile and does not want to make one now, the first result offers
-  a ready-made style: plainspoken, conversational or analytical. Send the user's choice back.
+- If the user has no Writing Profile and does not want to make one now, offer a ready-made
+  style: plainspoken, conversational or analytical. Call the same tool again with `setup`: the
+  same `writingJobVersionId`, `choice` `template` and the style as `templateId`.
 - If the user asks for their Writing Profile as a file, call `view_writing_profile` with
   `format` `voice_md`. It returns VOICE.md, an open format that other AI tools can read.
