@@ -10,7 +10,7 @@ cover letters and bios, speeches, scripts and stories.
 1. Add the plugin. In Claude Code, run:
 
    ```
-   /plugin install idiolect-ai --marketplace moshpit-labs/idiolect-mcp
+   /plugin install idiolect-ai --marketplace idiolect-ai/idiolect-mcp
    ```
 
    On claude.ai or in Cowork, add it from **Customize > Plugins**. Then connect the Idiolect AI
