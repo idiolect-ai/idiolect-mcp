@@ -164,4 +164,6 @@ Check that examples use supported fields and preserve user approval and the retu
 Generated catalog files come from the product repository's canonical contract.
 Report catalog changes in an issue rather than editing generated files by hand.
 
+[View Idiolect AI on Glama](https://glama.ai/mcp/servers/idiolect-ai/idiolect-mcp)
+
 MIT licensed.
